@@ -1,0 +1,95 @@
+@font-face {
+  font-family: "212 Keyboard";
+  src: url("../fonts/212-Keyboard.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Code New Roman";
+  src: url("../fonts/Code-New-Roman.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Code New Roman";
+  src: url("../fonts/Code-New-Roman-b.woff2") format("woff2");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Code New Roman";
+  src: url("../fonts/Code-New-Roman-i.woff2") format("woff2");
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+    --bs-body-font-family: "Code New Roman", system-ui, sans-serif;
+    --bs-body-bg: transparent;
+}
+
+.parallax-bg {
+    position: fixed;
+    inset: 0 0 auto 0;          /* pin to top, full width */
+    height: 180vh;              /* taller than the screen, so it has room to move */
+    z-index: -1;                /* sit behind everything */
+    background:
+        linear-gradient(rgba(0, 10, 30, 0.55), rgba(0, 10, 30, 0.85)),
+        url("../images/ocean-bg.jpg") center top / cover no-repeat;
+    will-change: transform;
+}
+
+.pecha-display-text {
+    text-align: center;
+    font-family: '212 Keyboard', monospace;
+    font-size: 5em;
+    margin-left: 20vw;
+    margin-right: 20vw;
+}
+
+.pecha-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.pecha-chip {
+    text-align: center;
+    box-shadow: 5px 5px;
+    border: 3px solid;
+    display: flex;
+    width: fit-content;
+    margin: .4em;
+    font-size: 1em;
+}
+
+.btn-pecha {
+    background-color: var(--bs-body-color);
+    color: #011b28;
+    display: flex;
+    width: 40vw;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+    margin-left: 30vw;
+    margin-right: 30vw;
+    padding: .8em;
+    padding-bottom: .4em;
+    border-radius: 8em;
+    font-size: 2em;
+    border: solid var(--bs-body-bg) 3px;
+}
+
+.btn-pecha:hover {
+    background-color: #011b28;
+    color: var(--bs-body-color);
+    border: solid var(--bs-body-color) 3px;
+}
