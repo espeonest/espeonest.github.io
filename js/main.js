@@ -24,3 +24,13 @@ if (!reduceMotion.matches) {
     window.addEventListener("resize", updateParallax);
     updateParallax();
 }
+
+document.querySelectorAll(".bubble-btn").forEach((btn) => {
+    const video = btn.querySelector("video");
+    const play = () => {
+        video.currentTime = 0;
+        video.play();
+    };
+    btn.addEventListener("mouseenter", play);
+    btn.addEventListener("focus", play);   // for keyboard users
+});

@@ -48,10 +48,8 @@
 
 .pecha-display-text {
     text-align: center;
-    font-family: '212 Keyboard', monospace;
-    font-size: 5em;
-    margin-left: 20vw;
-    margin-right: 20vw;
+    /* font-family: '212 Keyboard', monospace; */
+    font-size: 6em;
 }
 
 .pecha-header {
@@ -61,14 +59,40 @@
     justify-content: center;
 }
 
+.pecha-chip-box {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: #6a90a043;
+    padding: 2em;
+    border-radius: 2em;
+    box-shadow: 2px 2px 2px rgba(0, 10, 30, 0.2);
+}
+
 .pecha-chip {
     text-align: center;
-    box-shadow: 5px 5px;
-    border: 3px solid;
+    box-shadow: 5px 5px 2px rgba(0, 10, 30, 0.2);
+    border-top: 1px solid;
+    border-right: 7px solid;
+    border-bottom: 7px solid;
+    border-left: 1px solid;
+    border-radius: 1em;
     display: flex;
     width: fit-content;
     margin: .4em;
     font-size: 1em;
+}
+
+.oran {
+    color: #94D7D2;
+}
+
+.sitrus {
+    color: #7DB8AC;
+}
+
+.leppa {
+    color: #3eb595;
 }
 
 .btn-pecha {
@@ -86,10 +110,40 @@
     border-radius: 8em;
     font-size: 2em;
     border: solid var(--bs-body-bg) 3px;
+    box-shadow: 2px 2px 2px rgba(0, 10, 30, 0.2);
 }
 
 .btn-pecha:hover {
     background-color: #011b28;
     color: var(--bs-body-color);
     border: solid var(--bs-body-color) 3px;
+}
+
+.bubble-btn {
+    position: relative;
+    overflow: hidden;
+    padding: 1rem 2.5rem;      /* shows until the poster loads */
+}
+
+.bubble-btn__video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    object-fit: cover;
+    object-position: center bottom;
+}
+
+.bubble-btn__label {
+    position: relative;
+    z-index: 1;
+}
+
+.bubble-btn:hover .bubble-btn__video,
+.bubble-btn:focus-visible .bubble-btn__video {
+    opacity: 1;
 }
